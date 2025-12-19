@@ -1,0 +1,13 @@
+# Django and REST Framework
+Django==5.2.5
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.3
+
+# Database
+psycopg2-binary==2.9.10
+
+# Utilities
+python-dateutil==2.9.0.post0
+pytz==2025.2
+
